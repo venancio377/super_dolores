@@ -68,12 +68,6 @@ Capturas tomadas en el celular con la app corriendo:
 
 Cada ronda sigue el ciclo del manual: primero la prueba falla en rojo porque el código todavía no existe, luego se escribe lo mínimo para que pase en verde y al final se ordena sin romper nada.
 
-### Ronda 1. Preparar el proyecto
-
-**Código:** `pubspec.yaml`
-
-Esta ronda no trae archivo de pruebas propio; se checa que todo siga en verde con `flutter test`.
-
 ### Ronda 2. Dinero, fechas y errores
 
 **Código:** `lib/dominio/dinero.dart`, `lib/dominio/excepciones.dart`
@@ -92,42 +86,6 @@ flutter test test/dominio_test.dart
 
 ![Fase 2 en verde](capturas/fases/fase_02_verde.png)
 
-### Ronda 3. El monedero: contabilidad, no un número
-
-**Código:** `lib/dominio/monedero.dart`
-
-Esta ronda no trae archivo de pruebas propio; se checa que todo siga en verde con `flutter test`.
-
-### Ronda 4. Eventos: el sistema nervioso
-
-**Código:** `lib/dominio/eventos.dart`
-
-Esta ronda no trae archivo de pruebas propio; se checa que todo siga en verde con `flutter test`.
-
-### Ronda 5. Mensajería con dinero dentro del chat
-
-**Código:** `lib/dominio/mensajeria.dart`
-
-Esta ronda no trae archivo de pruebas propio; se checa que todo siga en verde con `flutter test`.
-
-### Ronda 6. Comercio local con comisión
-
-**Código:** `lib/dominio/comercio.dart`
-
-Esta ronda no trae archivo de pruebas propio; se checa que todo siga en verde con `flutter test`.
-
-### Ronda 7. Transporte: distancia, tarifa y máquina de estados
-
-**Código:** `lib/dominio/transporte.dart`
-
-Esta ronda no trae archivo de pruebas propio; se checa que todo siga en verde con `flutter test`.
-
-### Ronda 8. Mini-apps, permisos y la plataforma
-
-**Código:** `lib/dominio/mini_app.dart`, `lib/dominio/contexto.dart`, `lib/dominio/plataforma.dart`
-
-Esta ronda no trae archivo de pruebas propio; se checa que todo siga en verde con `flutter test`.
-
 ### Ronda 9. Lealtad: el motor de retención
 
 **Código:** `lib/dominio/lealtad.dart`
@@ -145,18 +103,6 @@ flutter test test/retencion_test.dart
 🟢 **Verde** (con el código de la ronda la prueba pasa)
 
 ![Fase 9 en verde](capturas/fases/fase_09_verde.png)
-
-### Ronda 10. Analítica: medir la retención sin engañarse
-
-**Código:** `lib/dominio/analitica.dart`
-
-Esta ronda no trae archivo de pruebas propio; se checa que todo siga en verde con `flutter test`.
-
-### Ronda 11. Notificaciones éticas y sugerencias
-
-**Código:** `lib/dominio/notificaciones.dart`, `lib/dominio/sugerencias.dart`
-
-Esta ronda no trae archivo de pruebas propio; se checa que todo siga en verde con `flutter test`.
 
 ### Ronda 12. ViewModels
 
@@ -179,12 +125,6 @@ flutter test test/vms_test.dart
 🟢 **Verde** (con el código de la ronda la prueba pasa)
 
 ![Fase 12 en verde](capturas/fases/fase_12_verde.png)
-
-### Ronda 13. Las pantallas y la concha de la SuperApp
-
-**Código:** `lib/main.dart`, `lib/presentacion/pantallas/widgets.dart`, `lib/presentacion/pantallas/pantalla_inicio.dart`, `lib/presentacion/pantallas/pantalla_chat.dart`, `lib/presentacion/pantallas/pantalla_monedero.dart`, `lib/presentacion/pantallas/pantalla_tienda.dart`, `lib/presentacion/pantallas/pantalla_viajes.dart`, `lib/presentacion/pantallas/pantalla_metricas.dart`, `lib/presentacion/pantallas/pantalla_horoscopo.dart`
-
-Esta ronda no trae archivo de pruebas propio; se checa que todo siga en verde con `flutter test`.
 
 ### Suite completa en verde
 
